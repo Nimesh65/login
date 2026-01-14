@@ -1,0 +1,13 @@
+@use "components" as *;
+@use "mixin" as *;
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    @include flex-row-center-center;
+    height: 100vh;
+
+}
+@include login-form;
+@include signup-form;
