@@ -11,3 +11,11 @@ body {
 }
 @include login-form;
 @include signup-form;
+
+.form.hide {
+    display: none;
+}
+
+.form-container.hide {
+    display: none;
+}
